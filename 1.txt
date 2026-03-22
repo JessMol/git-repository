@@ -1,1 +1,2 @@
-First 
+Some changes to 1.txt
+Some other changes to 1.txt
